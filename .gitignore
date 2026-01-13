@@ -1,0 +1,23 @@
+# Visual Studio
+.vs/
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+
+# Build folders
+Debug/
+Release/
+x64/
+x86/
+
+# Executables
+*.exe
+*.out
+
+# Object files
+*.obj
+*.o
+
+# Logs
+*.log
